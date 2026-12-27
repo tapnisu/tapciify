@@ -8,7 +8,7 @@
 
 2. [Rust](https://www.rust-lang.org/tools/install)
    > **Important**:
-   > Current minimal Rust version is 1.87!
+   > Current minimal Rust version is 1.88!
 
 ## Installation
 
@@ -58,4 +58,4 @@ In this example I set framerate to 24 (but you can use any another)
 | Pixels   |<img alt="ASCII art using pixels (█ symbol)" src="assets/examples/ascii-pixels.webp" width=150> | `tapciify -i ./assets/examples/ferris.webp -w 64 --pixels` 
 | Braille  | <img alt="Braille" src="assets/examples/braille.webp" width=150> | `tapciify -i ./assets/examples/ferris.webp -w 64 -b` 
 | Braille colored  | <img alt="Braille colored" src="assets/examples/braille-colored.webp" width=150> | `tapciify -i ./assets/examples/ferris.webp -w 64 -bc` 
-| Background string | <img alt="Background string" src="assets/examples/background-string.webp" width=150> | `tapciify -i ./assets/examples/bad-apple.webp -w 64 --background-string badapple` 
+| Background string | <img alt="Background string" src="assets/examples/background-string.webp" width=150> | `tapciify -i ./assets/examples/bad-apple.webp -w 64 --background-string badapple`

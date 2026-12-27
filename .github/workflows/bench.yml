@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # Don't forget to update `Cargo.toml`
-      - name: Setup rust 1.87.0
-        run: rustup toolchain install 1.87.0 --profile minimal --no-self-update
+      - name: Setup rust 1.88.0
+        run: rustup toolchain install 1.88.0 --profile minimal --no-self-update
       - name: Bench
         run: cargo bench
