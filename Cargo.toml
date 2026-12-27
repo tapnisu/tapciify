@@ -13,7 +13,6 @@ rust-version = "1.87"
 
 documentation = "https://docs.rs/tapciify"
 repository = "https://github.com/tapnisu/tapciify"
-homepage = "https://github.com/tapnisu/tapciify"
 categories = [
     "command-line-utilities",
     "multimedia",
