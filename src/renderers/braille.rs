@@ -146,8 +146,8 @@ pub fn calc_braille_pixels(x: u32, y: u32) -> [(u32, u32); 8] {
         (x, y + 1),
         (x, y + 2),
         (x + 1, y),
-        (x, y + 1),
-        (x, y + 2),
+        (x + 1, y + 1),
+        (x + 1, y + 2),
         (x, y + 3),
         (x + 1, y + 3),
     ]
